@@ -1,0 +1,2 @@
+# Publicação
+Preparado para Cloudflare Workers Static Assets, plano gratuito e workers.dev, apenas após autorização. Branch main para primeira publicação. Build: npm run validate; deploy: npx wrangler deploy; root /; assets dist/amanda-nails/browser. Antes de publicar como negócio real: confirmar número, valores, serviços/durações, fotos autorizadas e depoimentos; testar acessibilidade, mobile e links; rever marcações de demo e SEO. Não cadastrar domínio ou plano pago sem autorização. Nenhum deploy executado nesta revisão.

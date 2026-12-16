@@ -1,0 +1,185 @@
+{
+  "brand": "Amanda Nails",
+  "tagline": "NAIL DESIGN & BEAUTY",
+  "demo": true,
+  "whatsapp": "5521988981412",
+  "hero": {
+    "eyebrow": "SEU MOMENTO DE AUTOCUIDADO",
+    "title": "A beleza está nos detalhes.",
+    "description": "Unhas que traduzem seu estilo. Do clássico ao sofisticado, encontre o cuidado que combina com você.",
+    "image": "https://images.pexels.com/photos/9775261/pexels-photo-9775261.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "alt": "Mãos com unhas bem cuidadas em cenário rosa suave"
+  },
+  "about": "Um espaço pensado para valorizar sua beleza e sua personalidade. Cada atendimento é uma oportunidade de desacelerar, escolher suas cores favoritas e sair com unhas que fazem você se sentir ainda mais confiante.",
+  "categories": [
+    {
+      "id": "all",
+      "label": "Todos"
+    },
+    {
+      "id": "classic",
+      "label": "Clássicos"
+    },
+    {
+      "id": "gel",
+      "label": "Gel & alongamento"
+    },
+    {
+      "id": "art",
+      "label": "Nail art & cuidados"
+    }
+  ],
+  "services": [
+    {
+      "id": "manicure",
+      "name": "Manicure clássica",
+      "description": "Cuidado das cutículas, modelagem e esmaltação tradicional para um acabamento impecável.",
+      "price": 35,
+      "category": "classic",
+      "duration": "45 min",
+      "tone": "#c99198"
+    },
+    {
+      "id": "pedicure",
+      "name": "Pedicure",
+      "description": "Cuidado com as unhas dos pés, modelagem e esmaltação com um toque de bem-estar.",
+      "price": 45,
+      "category": "classic",
+      "duration": "50 min",
+      "tone": "#b57b80"
+    },
+    {
+      "id": "combo",
+      "name": "Mão e pé",
+      "description": "O ritual completo para renovar suas unhas e aproveitar um momento só seu.",
+      "price": 75,
+      "category": "classic",
+      "duration": "1h 30",
+      "tone": "#94495d"
+    },
+    {
+      "id": "gel",
+      "name": "Esmaltação em gel",
+      "description": "Brilho intenso e acabamento duradouro com esmaltação curada em cabine.",
+      "price": 80,
+      "category": "gel",
+      "duration": "1h",
+      "tone": "#e1b8ac"
+    },
+    {
+      "id": "blindagem",
+      "name": "Blindagem de unhas",
+      "description": "Camada protetora em gel para ajudar a preservar as unhas naturais.",
+      "price": 90,
+      "category": "gel",
+      "duration": "1h 15",
+      "tone": "#d4a5a0"
+    },
+    {
+      "id": "alongamento",
+      "name": "Alongamento em gel",
+      "description": "Comprimento e formato personalizados com acabamento delicado e natural.",
+      "price": 160,
+      "category": "gel",
+      "duration": "2h 30",
+      "tone": "#7f354c"
+    },
+    {
+      "id": "manutencao",
+      "name": "Manutenção de gel",
+      "description": "Renovação do alongamento, ajuste do formato e acabamento.",
+      "price": 100,
+      "category": "gel",
+      "duration": "1h 45",
+      "tone": "#a26470"
+    },
+    {
+      "id": "nailart",
+      "name": "Nail art",
+      "description": "Decorações delicadas e detalhes criativos para expressar sua personalidade.",
+      "price": 20,
+      "category": "art",
+      "duration": "Adicional",
+      "tone": "#b39978"
+    },
+    {
+      "id": "spa",
+      "name": "Spa dos pés",
+      "description": "Esfoliação e hidratação para um momento relaxante de cuidado.",
+      "price": 65,
+      "category": "art",
+      "duration": "50 min",
+      "tone": "#c2a494"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "title": "Rosa delicado",
+      "image": "https://images.pexels.com/photos/939835/pexels-photo-939835.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Mão com manicure rosa e brilho",
+      "credit": "Valeria Boltneva",
+      "source": "https://www.pexels.com/photo/person-s-hand-with-pink-manicure-939835/"
+    },
+    {
+      "id": "g2",
+      "title": "Brilho sofisticado",
+      "image": "https://images.pexels.com/photos/16363470/pexels-photo-16363470.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Mãos com unhas decoradas e glitter",
+      "credit": "Oswal Darks",
+      "source": "https://www.pexels.com/pt-br/foto/maos-com-manicure-profissional-feita-16363470/"
+    },
+    {
+      "id": "g3",
+      "title": "Detalhes florais",
+      "image": "https://images.pexels.com/photos/17471377/pexels-photo-17471377.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Unhas em degradê com detalhes florais",
+      "credit": "abolfazl zarghami",
+      "source": "https://www.pexels.com/pt-br/foto/maos-mulher-profissional-esmalte-de-unha-17471377/"
+    },
+    {
+      "id": "g4",
+      "title": "Elegância cotidiana",
+      "image": "https://images.pexels.com/photos/939834/pexels-photo-939834.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Mão com manicure rosa sobre tecido",
+      "credit": "Valeria Boltneva",
+      "source": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/"
+    },
+    {
+      "id": "g5",
+      "title": "Expressão e personalidade",
+      "image": "https://images.pexels.com/photos/34885844/pexels-photo-34885844.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Nail art rosa com anel dourado",
+      "credit": "Salim Da",
+      "source": "https://www.pexels.com/photo/elegant-hand-with-pink-nail-art-and-gold-ring-34885844/"
+    },
+    {
+      "id": "g6",
+      "title": "Acabamento delicado",
+      "image": "https://images.pexels.com/photos/939836/pexels-photo-939836.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Close de manicure rosa brilhante",
+      "credit": "Valeria Boltneva",
+      "source": "https://www.pexels.com/photo/pink-manicure-939836/"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "name": "Exemplo de relato 01",
+      "text": "Adorei o cuidado com os detalhes e a escolha da cor. Foi um momento muito especial.",
+      "example": true
+    },
+    {
+      "id": "r2",
+      "name": "Exemplo de relato 02",
+      "text": "O acabamento ficou delicado, exatamente do jeito que eu imaginava.",
+      "example": true
+    },
+    {
+      "id": "r3",
+      "name": "Exemplo de relato 03",
+      "text": "Gostei da atenção durante o atendimento e de poder escolher meu estilo com calma.",
+      "example": true
+    }
+  ]
+}

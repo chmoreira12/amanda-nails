@@ -1,0 +1,18 @@
+<section class="section gallery-section" id="galeria" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-heading"><p class="eyebrow"><span></span> 02 / INSPIRAÇÃO</p><h2 id="gallery-title">Pequenos detalhes.<br><em>Grandes encantos.</em></h2><p>Explore ideias de cores, acabamentos e estilos para o seu próximo atendimento.</p></div>
+    <p class="demo-note">Fotos ilustrativas de referência (Pexels), não representam trabalhos realizados por Amanda.</p>
+    <div class="photo-grid">
+      @for (photo of photos; track photo.id; let i=$index) {
+        <button type="button" class="photo-tile" (click)="open(i,$event)" [attr.aria-label]="'Ampliar: '+photo.title">
+          <img [src]="photo.image" [alt]="photo.alt" loading="lazy" decoding="async"><span class="photo-caption">{{photo.title}} <span aria-hidden="true">↗</span></span>
+        </button>
+      }
+    </div>
+    <dialog #dialog class="lightbox" (close)="restoreFocus()" (keydown)="key($event)" aria-label="Foto ampliada">
+      <div class="lightbox-header"><span>{{selected()+1}} / {{photos.length}}</span><button type="button" (click)="close()" aria-label="Fechar foto">×</button></div>
+      <img [src]="photos[selected()].image" [alt]="photos[selected()].alt">
+      <div class="lightbox-controls"><button type="button" (click)="move(-1)" aria-label="Foto anterior">←</button><div>{{photos[selected()].title}}<small><a [href]="photos[selected()].source" target="_blank" rel="noopener noreferrer">Foto: {{photos[selected()].credit}} / Pexels</a></small></div><button type="button" (click)="move(1)" aria-label="Próxima foto">→</button></div>
+    </dialog>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+<a href="#conteudo" class="skip">Ir para conteúdo</a>
+<header class="header" (keydown.escape)="closeMenu()"><div class="container nav">
+  <a href="#inicio" class="brand" aria-label="Amanda Nails, início" (click)="closeMenu()"><span class="monogram">a<span>.</span></span><span class="brand-text">amanda <em>nails</em><small>NAIL DESIGN & BEAUTY</small></span></a>
+  <button type="button" class="menu-toggle" (click)="menuOpen.set(!menuOpen())" [attr.aria-expanded]="menuOpen()" aria-controls="nav-links" [attr.aria-label]="menuOpen()?'Fechar menu':'Abrir menu'">{{menuOpen()?'×':'☰'}}</button>
+  <nav id="nav-links" [class.open]="menuOpen()" aria-label="Navegação principal">@for(link of links;track link.id){<a [href]="'#'+link.id" (click)="closeMenu()">{{link.label}}</a>}</nav>
+  <a class="button nav-cta" [href]="booking" target="_blank" rel="noopener noreferrer">Agendar horário <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="conteudo">
+  <section id="inicio" class="hero container" aria-labelledby="hero-title">
+    <div class="hero-copy"><p class="eyebrow"><span></span>{{studio.hero.eyebrow}}</p><h1 id="hero-title">A beleza está<br>nos <em>detalhes.</em></h1><p class="hero-description">{{studio.hero.description}}</p>
+      <div class="hero-actions"><a href="#servicos" class="button">Explorar serviços <span aria-hidden="true">↘</span></a><a [href]="booking" class="text-link" target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp ↗</a></div>
+      @if(studio.demo){<p class="hero-note">Modelo demonstrativo de catálogo e portfólio.</p>}
+    </div>
+    <div class="hero-visual"><div class="hero-frame"><img [src]="studio.hero.image" [alt]="studio.hero.alt" fetchpriority="high"><span class="hero-photo-note">FOTO ILUSTRATIVA</span></div><div class="hero-stamp"><span>✳</span><small>BELEZA EM<br>CADA DETALHE</small></div></div>
+  </section>
+  <div class="ribbon"><span>Manicure</span><i>✦</i><span>Pedicure</span><i>✦</i><span>Gel & alongamento</span><i>✦</i><span>Nail art</span></div>
+  <app-catalog/>
+  <section class="about container" aria-labelledby="about-title"><div class="about-mark" aria-hidden="true">a.</div><div><p class="eyebrow">UM MOMENTO PARA VOCÊ</p><h2 id="about-title">Mais que unhas, <em>autocuidado.</em></h2><p>{{studio.about}}</p></div></section>
+  <app-gallery/><app-reviews/>
+  <section id="contato" class="contact container"><p class="eyebrow">VAMOS CONVERSAR</p><h2>Reserve um momento <em>para você.</em></h2><p>Escolha seu serviço e consulte os horários disponíveis pelo WhatsApp.</p><a class="button" [href]="booking" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp ↗</a></section>
+</main>
+<footer class="footer container"><a href="#inicio" class="brand"><span class="monogram">a<span>.</span></span><span class="brand-text">amanda <em>nails</em></span></a><small>© Amanda Nails · Nail Design & Beauty</small><a href="#inicio">Voltar ao início ↑</a></footer>
+<a class="floating" [href]="booking" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp (nova aba)"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L4 20l.9-3.8a8.5 8.5 0 1 1 15.6-4.6Z"/><path d="M9 8c-.6-.7-1.4 0-1.3.9.2 3.3 3.2 6.3 6.5 6.6.9.1 1.7-.7 1-1.3l-1.8-1.2-1 .8a6 6 0 0 1-2.5-2.5l.7-1Z"/></svg></a>

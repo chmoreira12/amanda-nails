@@ -1,0 +1,16 @@
+<section id="servicos" class="section catalog container" aria-labelledby="catalog-title">
+  <div class="section-heading"><p class="eyebrow"><span></span> 01 / CATÁLOGO</p><h2 id="catalog-title">Seu próximo <em>momento.</em></h2><p>Escolha o cuidado que combina com você. Toque em um serviço para conversar pelo WhatsApp.</p></div>
+  @if (studio.demo) { <p class="demo-note">Catálogo demonstrativo · Valores e tempos ilustrativos, sujeitos à confirmação.</p> }
+  <div class="filters" role="group" aria-label="Filtrar serviços">
+    @for (category of studio.categories; track category.id) { <button type="button" [class.active]="active() === category.id" [attr.aria-pressed]="active() === category.id" (click)="select(category.id)">{{category.label}}</button> }
+  </div>
+  <div class="service-grid" aria-live="polite">
+    @for (service of services(); track service.id; let i = $index) {
+      <a class="service-card" [style.--tone]="service.tone" [style.--delay]="(i % 3)*60+'ms'" [href]="link(service)" target="_blank" rel="noopener noreferrer" (pointermove)="illuminate($event)" [attr.aria-label]="'Consultar ' + service.name + ', ' + price(service.price) + ', pelo WhatsApp (nova aba)'">
+        <div class="service-top"><span class="swatch" aria-hidden="true"><i></i></span><span class="duration">{{service.duration}}</span></div>
+        <h3>{{service.name}}</h3><p>{{service.description}}</p>
+        <div class="service-bottom"><div><small>VALOR</small><strong>{{price(service.price)}}</strong></div><span class="service-arrow" aria-hidden="true">↗</span></div>
+      </a>
+    }
+  </div>
+</section>
