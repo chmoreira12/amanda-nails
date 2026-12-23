@@ -23,7 +23,7 @@ Conteúdo inicial demonstrativo: preços/durações sugeridos, fotografias de re
 Leia AGENTS.md e docs/PROJECT.md, docs/DESIGN.md, docs/CONTEXT.md e docs/RELEASE.md. Não modificar outros repositórios. Cloudflare preparada, não publicada.
 
 ## Créditos de imagens
-- Hero: SHVETS production — https://www.pexels.com/photo/hands-with-manicured-nails-9775261/
+- Hero: fotografia ilustrativa gerada por inteligência artificial (não representa a profissional real).
 - Valeria Boltneva — https://www.pexels.com/photo/person-s-hand-with-pink-manicure-939835/ ; https://www.pexels.com/photo/woman-with-pink-manicure-939834/ ; https://www.pexels.com/photo/pink-manicure-939836/
 - Oswal Darks — https://www.pexels.com/pt-br/foto/maos-com-manicure-profissional-feita-16363470/
 - abolfazl zarghami — https://www.pexels.com/pt-br/foto/maos-mulher-profissional-esmalte-de-unha-17471377/
